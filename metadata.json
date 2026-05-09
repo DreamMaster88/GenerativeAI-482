@@ -1,0 +1,6 @@
+{
+  "name": "StatementSense OCR",
+  "description": "Smart bank statement OCR that extracts, categorizes, and converts transaction data from PDFs and images into structured CSV tables using Gemini 2.0 Flash.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
